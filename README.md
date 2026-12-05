@@ -19,11 +19,23 @@ FF.py is freely available for download from our git repository under the terms o
 
 Please contact the author [Robert W. Góra](mailto:robert.gora@pwr.edu.pl).
 
+## Theory and tutorial
+
+- [Theory](Theory.md): energy and dipole expansions, finite-difference formulas,
+  field sets, Romberg extrapolation and density-response conventions.
+- [Theory in the wiki](https://github.com/rgora/FF.py/wiki/Theory).
+- [HVPT-EDS](https://github.com/rgora/HVPT-EDS): interaction-energy decomposition
+  and interaction-induced properties.
+
+The public script retains Python 2 syntax. The theory page identifies current
+limitations of mixed-component formulas and the density-map exporter; this
+documentation update does not modify the numerical implementation.
+
 ## Tutorials & References ##
 
 For the details of finite field approach I can recommend a review by Kurtz and Dudis [1], whereas the details of the iterative Generalized Romberg differentiation procedure can be found in the paper by Medved et al. [2]. This script has been used also in our recent papers [3,4].
 
-The usage of the script itself is rather self-explanatory, however, I have prepared a short [Tutorial](https://github.com/rgora/FF.py/wiki/tutorial) which is available through project's wiki.
+The usage of the script itself is rather self-explanatory, however, I have prepared a short [Tutorial](https://github.com/rgora/FF.py/wiki/Tutorial) which is available through project's wiki.
 
 ## References ##
 
