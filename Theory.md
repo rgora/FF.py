@@ -214,8 +214,8 @@ $$
 \begin{aligned}
 D_1(t)&=\frac{g(t)-g(-t)}{2t},\\
 D_2(t)&=\frac{g(t)+g(-t)-2g(0)}{t^2},\\
-D_3(t)&=\frac{3[g(at)-g(-at)-a\{g(t)-g(-t)\}]}{a(a^2-1)t^3},\\
-D_4(t)&=\frac{12[g(at)+g(-at)-a^2\{g(t)+g(-t)\}
+D_3(t)&=\frac{3[g(at)-g(-at)-a\lbrace g(t)-g(-t)\rbrace ]}{a(a^2-1)t^3},\\
+D_4(t)&=\frac{12[g(at)+g(-at)-a^2\lbrace g(t)+g(-t)\rbrace 
 +2(a^2-1)g(0)]}{a^2(a^2-1)t^4}.
 \end{aligned}
 $$
@@ -250,13 +250,13 @@ $$
 {\partial F_{j_1}\cdots\partial F_{j_n}}\right|_{\mathbf F=0}.
 $$
 
-Since $\mu_i=\sum_A Z_AR_{Ai}-\int r_i\rho(\mathbf r)\,d\mathbf r$, the
+Since $\mu_i=\sum_A Z_AR_{Ai}-\int r_i\rho(\mathbf r)\thinspace d\mathbf r$, the
 corresponding electronic property contributions satisfy
 
 $$
-\alpha_{ij}=-\int r_i\rho^{(1)}_j\,d\mathbf r,\qquad
-\beta_{ijk}=-\int r_i\rho^{(2)}_{jk}\,d\mathbf r,\qquad
-\gamma_{ijkl}=-\int r_i\rho^{(3)}_{jkl}\,d\mathbf r.
+\alpha_{ij}=-\int r_i\rho^{(1)}_j\thinspace d\mathbf r,\qquad
+\beta_{ijk}=-\int r_i\rho^{(2)}_{jk}\thinspace d\mathbf r,\qquad
+\gamma_{ijkl}=-\int r_i\rho^{(3)}_{jkl}\thinspace d\mathbf r.
 $$
 
 These definitions contain no extra factorial. A density Taylor coefficient
