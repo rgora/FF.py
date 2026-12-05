@@ -106,15 +106,15 @@ to the same response definition and converged electronic state.
 The scalar summaries in `FDIFF.Calculate` use the static tensor convention
 
 $$
-\overline\alpha=\tfrac13\sum_i\alpha_{ii},\qquad
-b_i=\tfrac35\sum_j\beta_{ijj},\qquad
-\beta_{\rm vec}=|\mathbf b|,\qquad
-\beta_\mu=\frac{\boldsymbol\mu\cdot\mathbf b}{|\boldsymbol\mu|},
+\overline{\alpha}=\frac{1}{3}\sum_i\alpha_{ii},\qquad
+b_i=\frac{3}{5}\sum_j\beta_{ijj},\qquad
+\beta_{\mathrm{vec}}=|\mathbf{b}|,\qquad
+\beta_{\mu}=\frac{\boldsymbol{\mu}\cdot\mathbf{b}}{|\boldsymbol{\mu}|},
 $$
 
 $$
-\overline\gamma=\tfrac15\left(\sum_i\gamma_{iiii}
-+2\sum_{i<j}\gamma_{iijj}\right).
+\overline{\gamma}=\frac{1}{5}\left(\sum_i\gamma_{iiii}
++2\sum_{i\lt j}\gamma_{iijj}\right).
 $$
 
 The gamma contraction assumes the permutation symmetry of static energy
@@ -276,9 +276,17 @@ particular systems; that step is not a general recommendation.
 For a dimer in a common coordinate system and at fixed geometry,
 
 $$
-\Delta E(\mathbf F)=E_{AB}(\mathbf F)-E_A(\mathbf F)-E_B(\mathbf F),\qquad
-\Delta P^{(n)}=-\left.\partial_{\mathbf F}^{,n}\Delta E\right|_0.
+\Delta E(\mathbf{F})=E_{AB}(\mathbf{F})-E_A(\mathbf{F})-E_B(\mathbf{F}).
 $$
+
+$$
+\Delta P^{(n)}_{i_1\ldots i_n}=
+-\left.\frac{\partial^n\Delta E(\mathbf{F})}
+{\partial F_{i_1}\cdots\partial F_{i_n}}\right|_{\mathbf{F}=0}.
+$$
+
+Here $n=1,2,3,4$ gives the interaction-induced dipole moment, polarizability,
+first hyperpolarizability and second hyperpolarizability, respectively.
 
 Use the same fields, monomer definitions and complex-centred basis (including
 ghost functions) for counterpoise-consistent interaction properties.
